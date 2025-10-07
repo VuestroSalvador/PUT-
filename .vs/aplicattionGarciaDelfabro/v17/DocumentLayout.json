@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-1\\source\\repos\\aplicattionGarciaDelfabro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{075386FF-44D0-4051-8F3E-A3BEEDAB7A0B}|aplicattionGarciaDelfabro\\aplicattionGarciaDelfabro.csproj|c:\\users\\pc-1\\source\\repos\\aplicattiongarciadelfabro\\aplicattiongarciadelfabro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{075386FF-44D0-4051-8F3E-A3BEEDAB7A0B}|aplicattionGarciaDelfabro\\aplicattionGarciaDelfabro.csproj|solutionrelative:aplicattiongarciadelfabro\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\source\\repos\\aplicattionGarciaDelfabro\\aplicattionGarciaDelfabro\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "aplicattionGarciaDelfabro\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PC-1\\source\\repos\\aplicattionGarciaDelfabro\\aplicattionGarciaDelfabro\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "aplicattionGarciaDelfabro\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T00:51:21.498Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
